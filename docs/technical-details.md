@@ -18,7 +18,7 @@ GitHub unterstützt den textbasierten `bun.lock`. Siehe [unterstützte Ökosyste
 
 ## GitHub Pages
 
-`.github/workflows/pages.yml` ruft den fest auf `v0.2.0` gepinnten Workflow aus [`course-tooling`](https://github.com/litec-courses/course-tooling) auf. Er läuft bei Pull Requests, bei Pushes auf `main` und manuell, installiert Bun und Chromium und baut die Freigaben aus `lectures/publish.yml`.
+`.github/workflows/pages.yml` ruft den fest auf `v0.9.2` gepinnten Workflow aus [`course-tooling`](https://github.com/litec-courses/course-tooling) auf. Er läuft bei Pull Requests, bei Pushes auf `main` und manuell, installiert Bun und Chromium und baut die Freigaben aus `lectures/publish.yml`.
 
 Pull Requests bauen und prüfen nur. Pushes auf `main` und manuelle Läufe auf `main` veröffentlichen Decks, Folien-PDFs und Begleitblätter als Markdown aus `dist/`.
 
@@ -37,6 +37,8 @@ Der Befehl braucht Docker. Keine Ausgabe bedeutet: `actionlint` hat keine Proble
 
 ## Branch-Schutz
 
-Änderungen per Feature-Branch und Pull Request nach `main` bringen. Templates übertragen keine Repository-Einstellungen.
+Bei freigegebenen Repository-Regeln können Lehrkräfte direkt auf `main` committen und pushen; Feature-Branches und Pull Requests sind optional. Templates übertragen keine Repository-Einstellungen.
 
 Der Pages-Build kann als erforderlicher Pull-Request-Check dienen. Deployments bleiben auf `main` beschränkt. Die gemeinsame Einrichtung ist im Repository [`course-tooling`](https://github.com/litec-courses/course-tooling/blob/main/docs/github-organization.md) dokumentiert. Theme und Workflow werden nur durch einen bewusst geprüften Versions-Pin aktualisiert.
+
+Seit Tooling 0.9.2 übernimmt der Publisher bei Arbeitsblatt-Downloads den Quelldateinamen ohne Alias. Beim Update wird die gesamte Kursseite neu gebaut; bisher extern geteilte Download-URLs gegebenenfalls anpassen. Neue Arbeitsblätter verwenden `*-worksheet.md`; bestehende Dateinamen und der YAML-Schlüssel `handout:` bleiben gültig.

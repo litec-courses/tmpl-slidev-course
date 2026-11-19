@@ -34,7 +34,7 @@ bun run slides
 
 - `lectures/slides.md`: gemeinsamer Kursfoliensatz
 - `lectures/NN-thema-slides.md`: Folien einer Einheit
-- `lectures/NN-thema-begleitblatt.md`: Aufgaben und Hilfen
+- `lectures/NN-thema-worksheet.md`: Aufgaben und Hilfen
 - `lectures/00-demo/`: Slidev-Demo
 - `exams/`: nicht veröffentlichte Prüfungsunterlagen und Lösungen; neutrale Vorlagen liegen unter `exams/tmpl/`
 - `docs/`: Anleitungen zu Slidev, technischen Details und der GitHub-Organization
@@ -72,10 +72,18 @@ bun run pages:preview
 
 Im Kursrepository unter **Settings → Pages → Build and deployment** als Quelle **GitHub Actions** auswählen. Lösungen, Prüfungen und `_temp/` nicht in `lectures/publish.yml` aufnehmen.
 
-Theme, Publisher und wiederverwendbarer Pages-Workflow sind unveränderlich auf [`course-tooling@v0.8.0`](https://github.com/litec-courses/course-tooling/tree/v0.8.0) gepinnt.
+Theme, Publisher und wiederverwendbarer Pages-Workflow sind unveränderlich auf [`course-tooling@v0.9.2`](https://github.com/litec-courses/course-tooling/tree/v0.9.2) gepinnt.
 
 ## Lizenz
 
 Eigener Quellcode und eigene Template-Inhalte stehen unter der [MIT-Lizenz](LICENSE), sofern nicht anders angegeben.
 
 Die vom gemeinsamen Theme eingebetteten Fonts behalten ihre OFL-Lizenzen. Name, Logos und Branding von LiTec sind nicht Teil der MIT-Lizenz.
+
+## Tooling 0.9.2 und Worksheets
+
+Paket und Pages-Workflow sind gemeinsam auf `course-tooling@v0.9.2` festgelegt. Der Pages-Build erstellt die gesamte Kursseite neu. Downloads behalten jetzt ihren Quelldateinamen; alte `<slug>-begleitblatt.md`-Download-URLs entfallen. Extern geteilte Links bei Bedarf aktualisieren.
+
+Neue Arbeitsblätter als `*-worksheet.md` anlegen. Bestehende Begleitblätter müssen nicht umbenannt werden; ihre Pfade in `lectures/publish.yml` bleiben gültig. Der Konfigurationsschlüssel heißt weiterhin `handout:`. Kursweit eindeutige Download-Dateinamen verwenden.
+
+[Checkliste für Lehrkräfte: vom Template bis zum Deployment](https://github.com/litec-courses/course-tooling/blob/v0.9.2/docs/teacher-checklist.md) · Direkte Pushes auf `main` sind bei entsprechend freigegebenen Repository-Regeln möglich.

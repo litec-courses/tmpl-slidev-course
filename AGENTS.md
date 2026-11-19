@@ -18,9 +18,9 @@ Each unit contains:
 - a verifiable outcome
 - guidance and an extension task
 
-Slides contain concepts, questions, diagrams, and short examples. Handouts contain the assignment, required starter code, success criteria, a help card, an extension task, and sources. Avoid unnecessary duplication.
-When a handout exists, the corresponding practice slide explicitly directs learners to its assignment.
-When downloadable exercise files exist, the corresponding practice slide and handout direct learners to the ZIP on the course page instead of a private repository path.
+Slides contain concepts, questions, diagrams, and short examples. Worksheets contain the assignment, required starter code, success criteria, a help card, an extension task, and sources. Avoid unnecessary duplication.
+When a worksheet exists, the corresponding practice slide explicitly directs learners to its assignment.
+When downloadable exercise files exist, the corresponding practice slide and worksheet direct learners to the ZIP on the course page instead of a private repository path.
 End each teaching deck with an `Exit Ticket` before the sources.
 
 ## Files
@@ -28,7 +28,8 @@ End each teaching deck with an `Exit Ticket` before the sources.
 - Keep the repository root as small as practical. Place examples, documentation, scripts, and configuration in dedicated directories when supported by their tools.
 - Explain files that must remain in the repository root in `README.md`.
 - Slides: `lectures/NN-topic-slides.md`
-- Handout: `lectures/NN-topic-begleitblatt.md`
+- Worksheet: `lectures/NN-topic-worksheet.md`
+- Use `*-worksheet.md` for new worksheets. Existing `*-begleitblatt.md` or `*-handout.md` files may remain unchanged; keep their actual paths in `lectures/publish.yml` under `handout`. Published downloads preserve source filenames, so use unique filenames across the course.
 - Course deck: `lectures/slides.md`
 - Exams and related solutions: `exams/`
 - Chapter starts: unique `routeAlias`

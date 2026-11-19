@@ -45,7 +45,7 @@ bun run pages:preview                               # Pages prüfen
 ## Neue Einheit
 
 1. Beispieldeck und Begleitblatt kopieren.
-2. Als `NN-thema-slides.md` und `NN-thema-begleitblatt.md` benennen.
+2. Als `NN-thema-slides.md` und `NN-thema-worksheet.md` benennen.
 3. Titel, Autor, Lernziele und eindeutigen `routeAlias` setzen.
 4. Deck in `lectures/slides.md` einbinden.
 5. Kursübersicht und README ergänzen.
