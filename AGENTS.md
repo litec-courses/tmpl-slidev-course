@@ -6,6 +6,7 @@
 - Write teaching text and exercises in German. Keep IT terms and APIs in English.
 - Write all code examples in English, including variable, function, method, class, property, parameter, and example-data names.
 - Explain new terms when they first appear.
+- When an acronym or abbreviation is first introduced in the course, write out its full name and briefly explain its meaning or purpose; for example, Web Content Accessibility Guidelines (WCAG), guidelines for accessible web content. If earlier teaching material in the established learning sequence has already introduced it, it need not be expanded again in later slides or worksheets. Expand it when prior introduction is uncertain or a document is intended for readers outside that sequence.
 - Verify version-dependent statements against official sources.
 - Keep code examples small and executable.
 
@@ -37,6 +38,11 @@ End each teaching deck with an `Exit Ticket` before the sources.
 - Course label: `themeConfig.courseLabel`
 
 ## Design
+
+- Keep slide Markdown directly readable on GitHub. Do not use standalone attribute syntax such as `{.subtitle}` or decorative HTML to distinguish subtitles from teaching content.
+- Use `#` for the slide title. An optional subtitle is a fully italicized paragraph immediately after the title, written as `*Short subtitle*`. Use `##` only for a real subsection heading, not for a subtitle.
+- Explanations, definitions, and task instructions use normal dark body text, including directly after the title. Emphasize selected key terms with Markdown bold; do not bold entire paragraphs by default.
+- The shared theme must not automatically dim every first paragraph after a title (`h1 + p`). Only the explicitly italicized subtitle should receive subdued subtitle styling; it must remain legible. Introductory paragraphs need clear separation from the title: remove the inherited negative top margin and provide readable positive spacing. Implement shared typography in the theme and verify both content and cover slides. The pinned shared theme implements these rules starting with v0.9.3; do not duplicate them in course-local CSS.
 
 - Prefer Markdown.
 - Layouts: `default`, `cover`, `section`, `exercise`, `two-cols`.

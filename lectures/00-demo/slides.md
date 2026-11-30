@@ -9,7 +9,7 @@ routeAlias: demo
 
 # Slidev
 
-Markdown-Folien erstellen, präsentieren und exportieren
+*Markdown-Folien erstellen, präsentieren und exportieren*
 
 Kurzer Überblick über Bedienung, Layouts und Funktionen
 

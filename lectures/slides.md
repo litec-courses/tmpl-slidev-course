@@ -9,7 +9,7 @@ themeConfig:
 
 # Fach · Thema
 
-Jahrgang und Kursziel ergänzen
+*Jahrgang und Kursziel ergänzen*
 
 ---
 

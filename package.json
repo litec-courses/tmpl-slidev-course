@@ -14,8 +14,8 @@
     "pages:preview": "bunx vite preview --outDir dist"
   },
   "devDependencies": {
-    "@slidev/cli": "53.0.0",
-    "playwright-chromium": "1.64.1",
-    "slidev-theme-litec": "github:litec-courses/course-tooling#v0.9.2"
+    "@slidev/cli": "53.2.1",
+    "playwright-chromium": "1.65.1",
+    "slidev-theme-litec": "github:litec-courses/course-tooling#v0.9.3"
   }
 }
