@@ -10,7 +10,7 @@ themeConfig:
 
 # Beispieleinheit
 
-Ein Konzept verstehen und praktisch anwenden
+*Ein Konzept verstehen und praktisch anwenden*
 
 ---
 
